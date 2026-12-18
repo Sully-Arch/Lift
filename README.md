@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.png" alt="Lift: log every set, see every day. Screens of the workout, calendar and a logged session." width="100%">
+</p>
+
 # Lift — personal workout tracker
 
 A minimalist, mobile-first gym tracker. Log sets in seconds, see your training
